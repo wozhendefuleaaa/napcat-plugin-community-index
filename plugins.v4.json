@@ -15,7 +15,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 5822
+      "downloadCount": 5827
     },
     {
       "id": "napcat-plugin-cleaner",
@@ -30,7 +30,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 5822
+      "downloadCount": 5827
     },
     {
       "id": "napcat-plugin-debug",
@@ -44,7 +44,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1132
+      "downloadCount": 1135
     },
     {
       "id": "napcat-plugin-group-manager",
@@ -164,7 +164,7 @@
         "工具"
       ],
       "minVersion": "4.14.13",
-      "downloadCount": 8265
+      "downloadCount": 8267
     },
     {
       "id": "napcat-plugin-qemoji",
