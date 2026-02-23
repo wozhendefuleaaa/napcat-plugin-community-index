@@ -15,7 +15,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 5880
+      "downloadCount": 5934
     },
     {
       "id": "napcat-plugin-cleaner",
@@ -30,7 +30,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 5880
+      "downloadCount": 5934
     },
     {
       "id": "napcat-plugin-debug",
@@ -44,7 +44,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1154
+      "downloadCount": 1168
     },
     {
       "id": "napcat-plugin-group-manager",
@@ -60,7 +60,7 @@
         "管理"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 2548
+      "downloadCount": 2556
     },
     {
       "id": "napcat-plugin-auto-tasks",
@@ -75,7 +75,7 @@
         "定时任务"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 2427
+      "downloadCount": 2435
     },
     {
       "id": "napcat-plugin-tsai",
@@ -90,7 +90,7 @@
         "AI"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1030
+      "downloadCount": 1038
     },
     {
       "id": "napcat-plugin-auto-clear",
@@ -105,7 +105,7 @@
         "管理"
       ],
       "minVersion": "4.14.13",
-      "downloadCount": 396
+      "downloadCount": 401
     },
     {
       "id": "napcat-plugin-group-revoke",
@@ -120,7 +120,7 @@
         "撤回"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1379
+      "downloadCount": 1387
     },
     {
       "id": "napcat-plugin-bilibili",
@@ -135,7 +135,7 @@
         "娱乐"
       ],
       "minVersion": "4.14.13",
-      "downloadCount": 3059
+      "downloadCount": 3064
     },
     {
       "id": "napcat-plugin-puppeteer",
@@ -150,7 +150,7 @@
         "渲染"
       ],
       "minVersion": "4.14.13",
-      "downloadCount": 2392
+      "downloadCount": 2397
     },
     {
       "id": "napcat-plugin-ssqq",
@@ -164,7 +164,7 @@
         "工具"
       ],
       "minVersion": "4.14.13",
-      "downloadCount": 8312
+      "downloadCount": 8341
     },
     {
       "id": "napcat-plugin-qemoji",
@@ -179,7 +179,7 @@
         "表情"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1151
+      "downloadCount": 1159
     },
     {
       "id": "napcat-plugin-qqemoji",
@@ -194,7 +194,7 @@
         "表情"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1725
+      "downloadCount": 1733
     },
     {
       "id": "napcat-plugin-hjm",
@@ -209,7 +209,7 @@
         "哈基米"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1762
+      "downloadCount": 1770
     },
     {
       "id": "napcat-plugin-steam-depot",
@@ -223,7 +223,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 412
+      "downloadCount": 417
     },
     {
       "id": "napcat-plugin-autoaccept",
@@ -238,7 +238,7 @@
         "自动"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1351
+      "downloadCount": 1359
     },
     {
       "id": "napcat-plugin-diytitle",
@@ -253,7 +253,7 @@
         "头衔"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 772
+      "downloadCount": 780
     },
     {
       "id": "napcat-plugin-qq-version",
@@ -267,7 +267,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1009
+      "downloadCount": 1014
     },
     {
       "id": "napcat-plugin-terraria-wiki",
@@ -281,7 +281,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 236
+      "downloadCount": 244
     },
     {
       "id": "napcat-plugin-epic-free",
@@ -296,7 +296,7 @@
         "游戏"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 607
+      "downloadCount": 612
     },
     {
       "id": "napcat-plugin-openclaw",
@@ -326,7 +326,7 @@
         "工具"
       ],
       "minVersion": "4.14.13",
-      "downloadCount": 673
+      "downloadCount": 681
     },
     {
       "id": "napcat-plugin-email",
@@ -342,7 +342,7 @@
         "SMTP"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 485
+      "downloadCount": 493
     },
     {
       "id": "napcat-plugin-auto-to-like",
@@ -356,7 +356,7 @@
         "娱乐"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1262
+      "downloadCount": 1270
     },
     {
       "id": "napcat-plugin-master",
@@ -370,7 +370,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 659
+      "downloadCount": 667
     },
     {
       "id": "napcat-plugin-checkin",
@@ -385,7 +385,7 @@
         "娱乐"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1356
+      "downloadCount": 1364
     },
     {
       "id": "napcat-plugin-aichat",
@@ -400,7 +400,7 @@
         "AI"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1106
+      "downloadCount": 1114
     },
     {
       "id": "napcat-plugin-groupname",
@@ -414,7 +414,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 311
+      "downloadCount": 319
     },
     {
       "id": "napcat-plugin-novel-downloader",
@@ -429,7 +429,7 @@
         "娱乐"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 476
+      "downloadCount": 484
     },
     {
       "id": "napcat-plugin-douyin",
@@ -444,7 +444,7 @@
         "娱乐"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 1202
+      "downloadCount": 1210
     },
     {
       "id": "napcat-plugin-gscore-adapter",
@@ -458,7 +458,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 697
+      "downloadCount": 704
     },
     {
       "id": "napcat-plugin-manborvc",
@@ -472,7 +472,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 785
+      "downloadCount": 791
     },
     {
       "id": "napcat-plugin-mqtt",
@@ -486,7 +486,7 @@
         "工具"
       ],
       "minVersion": "4.14.0",
-      "downloadCount": 133
+      "downloadCount": 137
     }
   ]
 }
