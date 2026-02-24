@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updateTime": "2026-02-14T04:17:48Z",
+  "updateTime": "2026-02-24T13:31:07Z",
   "plugins": [
     {
       "id": "napcat-plugin-builtin",
@@ -14,8 +14,7 @@
         "官方",
         "工具"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 5934
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-cleaner",
@@ -29,8 +28,7 @@
         "官方",
         "工具"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 5934
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-debug",
@@ -43,8 +41,7 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1168
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-group-manager",
@@ -59,8 +56,7 @@
         "工具",
         "管理"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 2556
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-auto-tasks",
@@ -74,8 +70,7 @@
         "工具",
         "定时任务"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 2435
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-tsai",
@@ -89,23 +84,7 @@
         "工具",
         "AI"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1038
-    },
-    {
-      "id": "napcat-plugin-auto-clear",
-      "name": "自动清理",
-      "version": "1.2.0",
-      "description": "定时扫描并清理长期不发言的鱼干成员",
-      "author": "AQiaoYo",
-      "homepage": "https://github.com/AQiaoYo/napcat-plugin-auto-clear",
-      "downloadUrl": "https://github.com/AQiaoYo/napcat-plugin-auto-clear/releases/download/v1.2.0/napcat-plugin-auto-clear.zip",
-      "tags": [
-        "工具",
-        "管理"
-      ],
-      "minVersion": "4.14.13",
-      "downloadCount": 401
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-group-revoke",
@@ -119,38 +98,7 @@
         "群管",
         "撤回"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1387
-    },
-    {
-      "id": "napcat-plugin-bilibili",
-      "name": "Bilibili 解析",
-      "version": "1.1.4",
-      "description": "自动解析聊天消息中的 Bilibili 视频链接,并获取视频详情发送到聊天中",
-      "author": "AQiaoYo",
-      "homepage": "https://github.com/AQiaoYo/napcat-plugin-bilibili",
-      "downloadUrl": "https://github.com/AQiaoYo/napcat-plugin-bilibili/releases/download/v1.1.4/napcat-plugin-bilibili.zip",
-      "tags": [
-        "工具",
-        "娱乐"
-      ],
-      "minVersion": "4.14.13",
-      "downloadCount": 3064
-    },
-    {
-      "id": "napcat-plugin-puppeteer",
-      "name": "Puppeteer 渲染服务",
-      "version": "1.5.0",
-      "description": "NapCat Puppeteer 渲染服务插件 - 提供 HTML/模板截图渲染 API，供其他插件调用",
-      "author": "AQiaoYo",
-      "homepage": "https://github.com/AQiaoYo/napcat-plugin-puppeteer",
-      "downloadUrl": "https://github.com/AQiaoYo/napcat-plugin-puppeteer/releases/download/v1.5.0/napcat-plugin-puppeteer.zip",
-      "tags": [
-        "工具",
-        "渲染"
-      ],
-      "minVersion": "4.14.13",
-      "downloadCount": 2397
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-ssqq",
@@ -163,8 +111,7 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.13",
-      "downloadCount": 8341
+      "minVersion": "4.14.13"
     },
     {
       "id": "napcat-plugin-qemoji",
@@ -178,8 +125,7 @@
         "工具",
         "表情"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1159
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-qqemoji",
@@ -193,8 +139,7 @@
         "工具",
         "表情"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1733
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-hjm",
@@ -208,22 +153,21 @@
         "语音",
         "哈基米"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1770
+      "minVersion": "4.14.0"
     },
     {
-      "id": "napcat-plugin-steam-depot",
-      "name": "Steam Depot",
-      "version": "1.1.11",
-      "description": "从 GitHub 仓库和 ManifestHub 数据源获取 Steam 游戏的 Manifest 和 Depot 解密密钥，自动生成 Lua 脚本并打包发送到 QQ 群",
-      "author": "AQiaoYo",
-      "homepage": "https://github.com/AQiaoYo/napcat-plugin-steam-depot",
-      "downloadUrl": "https://github.com/AQiaoYo/napcat-plugin-steam-depot/releases/download/v1.1.11/napcat-plugin-steam-depot.zip",
+      "id": "napcat-plugin-delta-force",
+      "name": "三角洲行动",
+      "version": "1.1.1",
+      "description": "三角洲行动游戏数据查询插件 - 基于 NapCat 框架",
+      "author": "冷曦",
+      "homepage": "https://github.com/Entropy-Increase-Team/napcat-plugin-delta-force",
+      "downloadUrl": "https://github.com/Entropy-Increase-Team/napcat-plugin-delta-force/releases/download/v1.1.1/napcat-plugin-delta-force.zip",
       "tags": [
+        "游戏",
         "工具"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 417
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-autoaccept",
@@ -237,8 +181,7 @@
         "群管",
         "自动"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1359
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-diytitle",
@@ -252,22 +195,7 @@
         "工具",
         "头衔"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 780
-    },
-    {
-      "id": "napcat-plugin-qq-version",
-      "name": "QQ版本更新",
-      "version": "1.1.0",
-      "description": "检测 QQ 版本与 NapCat 推荐的 QQ 版本，支持在线更新升级",
-      "author": "AQiaoYo",
-      "homepage": "https://github.com/AQiaoYo/napcat-plugin-qq-version",
-      "downloadUrl": "https://github.com/AQiaoYo/napcat-plugin-qq-version/releases/download/v1.1.0/napcat-plugin-qq-version.zip",
-      "tags": [
-        "工具"
-      ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1014
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-terraria-wiki",
@@ -280,23 +208,7 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 244
-    },
-    {
-      "id": "napcat-plugin-epic-free",
-      "name": "Epic喜加一",
-      "version": "1.0.2",
-      "description": "Epic Games Store 每周免费游戏订阅推送插件",
-      "author": "AQiaoYo",
-      "homepage": "https://github.com/AQiaoYo/napcat-plugin-epic-free",
-      "downloadUrl": "https://github.com/AQiaoYo/napcat-plugin-epic-free/releases/download/v1.0.2/napcat-plugin-epic-free.zip",
-      "tags": [
-        "订阅",
-        "游戏"
-      ],
-      "minVersion": "4.14.0",
-      "downloadCount": 612
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-openclaw",
@@ -311,8 +223,7 @@
         "工具",
         "自动化"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 224
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-minecraft-connector",
@@ -325,8 +236,7 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.13",
-      "downloadCount": 681
+      "minVersion": "4.14.13"
     },
     {
       "id": "napcat-plugin-email",
@@ -341,22 +251,20 @@
         "邮件",
         "SMTP"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 493
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-auto-to-like",
       "name": "自动回赞",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "description": "这是一个自动回赞插件",
       "author": "Chace",
       "homepage": "https://github.com/ChaceQC/napcat-plugin-auto-to-like",
-      "downloadUrl": "https://github.com/ChaceQC/napcat-plugin-auto-to-like/releases/download/v1.0.0/napcat-plugin-auto-to-like.zip",
+      "downloadUrl": "https://github.com/ChaceQC/napcat-plugin-auto-to-like/releases/download/v1.0.2/napcat-plugin-auto-to-like.zip",
       "tags": [
         "娱乐"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1270
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-master",
@@ -369,8 +277,7 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 667
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-checkin",
@@ -384,8 +291,7 @@
         "工具",
         "娱乐"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1364
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-aichat",
@@ -399,8 +305,7 @@
         "工具",
         "AI"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1114
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-groupname",
@@ -413,8 +318,7 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 319
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-novel-downloader",
@@ -428,37 +332,34 @@
         "工具",
         "娱乐"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 484
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-douyin",
       "name": "抖音视频解析",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "description": "解析分享的抖音视频链接，获取视频信息和原视频并发送到群聊中。",
       "author": "BlackCyan",
       "homepage": "https://github.com/Black-Cyan/napcat-plugin-douyin",
-      "downloadUrl": "https://github.com/Black-Cyan/napcat-plugin-douyin/releases/download/v1.0.1/napcat-plugin-douyin.zip",
+      "downloadUrl": "https://github.com/Black-Cyan/napcat-plugin-douyin/releases/download/v1.0.3/napcat-plugin-douyin.zip",
       "tags": [
         "工具",
         "娱乐"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 1210
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-gscore-adapter",
       "name": "GScore 适配器",
-      "version": "1.0.3",
+      "version": "1.1.4",
       "description": "一个适用于NapCat的GScore适配器",
       "author": "MortalCat",
       "homepage": "https://github.com/xiowo/napcat-plugin-gscore-adapter",
-      "downloadUrl": "https://github.com/xiowo/napcat-plugin-gscore-adapter/releases/download/v1.0.3/napcat-plugin-gscore-adapter.zip",
+      "downloadUrl": "https://github.com/xiowo/napcat-plugin-gscore-adapter/releases/download/v1.1.4/napcat-plugin-gscore-adapter.zip",
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 704
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-manborvc",
@@ -471,22 +372,118 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 791
+      "minVersion": "4.14.0"
     },
     {
       "id": "napcat-plugin-mqtt",
       "name": "mqtt插件",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "NapCat连接MQTT服务器的插件，可以将QQ消息转发到MQTT服务器，或者从MQTT服务器接收消息并发送到QQ。",
       "author": "Chuyu",
       "homepage": "https://github.com/Chuyu2020/napcat-plugin-mqtt",
-      "downloadUrl": "https://github.com/Chuyu2020/napcat-plugin-mqtt/releases/download/v1.0.3/napcat-plugin-mqtt.zip",
+      "downloadUrl": "https://github.com/Chuyu2020/napcat-plugin-mqtt/releases/download/v1.0.4/napcat-plugin-mqtt.zip",
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0",
-      "downloadCount": 137
+      "minVersion": "4.14.0"
+    },
+    {
+      "id": "napcat-plugin-rss",
+      "name": "RSS 订阅推送",
+      "version": "1.0.3",
+      "description": "NapCat RSS 订阅推送插件 - 定时检测 RSS 更新并推送到群",
+      "author": "Your Name",
+      "homepage": "https://github.com/MY-Final/napcat-plugin-rss",
+      "downloadUrl": "https://github.com/MY-Final/napcat-plugin-rss/releases/download/v1.0.3/napcat-plugin-rss.zip",
+      "tags": [
+        "工具",
+        "RSS"
+      ],
+      "minVersion": "4.14.0"
+    },
+    {
+      "id": "napcat-plugin-today-wife",
+      "name": "今日老婆",
+      "version": "1.0.5",
+      "description": "群聊互动插件 - 发送'今日老婆'随机抽取群成员作为今日老婆，支持每日记录和头像展示",
+      "author": "Sakurakilove",
+      "homepage": "https://github.com/Sakurakilove/napcat-plugin-today-wife",
+      "downloadUrl": "https://github.com/Sakurakilove/napcat-plugin-today-wife/releases/download/v1.0.5/napcat-plugin-today-wife.zip",
+      "tags": [
+        "娱乐",
+        "群聊"
+      ],
+      "minVersion": "4.14.0"
+    },
+    {
+      "id": "napcat-plugin-60s-api",
+      "name": "60s API",
+      "version": "1.1.1",
+      "description": "60s API 聚合插件 - 聚合多种实用API，包括热点资讯、天气、榜单查询等功能",
+      "author": "朝歌",
+      "homepage": "https://github.com/chaoge/napcat-plugin-60s-api",
+      "downloadUrl": "https://github.com/Sakurakilove/napcat-plugin-60s-api/releases/download/v1.1.1/napcat-plugin-60s-api.zip",
+      "tags": [
+        "工具",
+        "资讯",
+        "查询"
+      ],
+      "minVersion": "4.14.0"
+    },
+    {
+      "id": "napcat-plugin-auto-lucky-bag",
+      "name": "自动福袋",
+      "version": "1.0.0",
+      "description": "自动抽取 QQ 福袋",
+      "author": "Nacho",
+      "homepage": "https://github.com/KyuharuTE/napcat-plugin-auto-lucky-bag",
+      "downloadUrl": "https://github.com/KyuharuTE/napcat-plugin-auto-lucky-bag/releases/download/v1.0.0/napcat-plugin-auto-lucky-bag.zip",
+      "tags": [
+        "工具"
+      ],
+      "minVersion": "4.14.0"
+    },
+    {
+      "id": "napcat-plugin-pixiv",
+      "name": "Pixiv 图片",
+      "version": "1.0.8",
+      "description": "NapCat Pixiv 插件 - 搜索与推荐 Pixiv 插画，支持合并转发",
+      "author": "ChaceQC",
+      "homepage": "https://github.com/ChaceQC/napcat-plugin-pixiv",
+      "downloadUrl": "https://github.com/ChaceQC/napcat-plugin-pixiv/releases/download/v1.0.8/napcat-plugin-pixiv.zip",
+      "tags": [
+        "图片",
+        "Pixiv"
+      ],
+      "minVersion": "4.14.0"
+    },
+    {
+      "id": "napcat-plugin-brushing",
+      "name": "官机互刷插件",
+      "version": "1.0.2",
+      "description": "官机互刷DAU插件，自动与在线官机互刷提升DAU",
+      "author": "蛙蛙",
+      "homepage": "https://github.com/wozhendefuleaaa/napcat-plugin-brushing",
+      "downloadUrl": "https://github.com/wozhendefuleaaa/napcat-plugin-brushing/releases/download/v1.0.2/napcat-plugin-brushing.zip",
+      "tags": [
+        "工具",
+        "自动化"
+      ],
+      "minVersion": "4.14.0"
+    },
+    {
+      "id": "napcat-plugin-update-checker",
+      "name": "插件更新检测",
+      "version": "1.0.1",
+      "description": "一个支持添加第三方插件源的插件更新检测工具，定时检查已安装插件更新，可设置提醒或自动更新。",
+      "author": "MortalCat",
+      "homepage": "https://github.com/xiowo/napcat-plugin-update-checker",
+      "downloadUrl": "https://github.com/xiowo/napcat-plugin-update-checker/releases/download/v1.0.1/napcat-plugin-update-checker.zip",
+      "tags": [
+        "工具",
+        "管理"
+      ],
+      "minVersion": "4.14.0"
     }
   ]
 }
